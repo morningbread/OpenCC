@@ -41,8 +41,3 @@ for VERSION in 3.7 3.8 3.9 3.10 3.11; do
     conda deactivate
     rm -rf build python/opencc/clib OpenCC.egg-info
 done
-
-# Upload to PyPI
-conda activate py3.8
-python -m pip install twine
-python -m twine upload dist/*

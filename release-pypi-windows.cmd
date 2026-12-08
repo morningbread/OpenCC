@@ -28,8 +28,3 @@ for %%v in (%VERSIONS%) do (
     CALL C:\Miniconda/condabin/conda.bat deactivate
     rmdir /S /Q build python\opencc\clib OpenCC.egg-info
 )
-
-REM Upload to PyPI
-C:\Miniconda/condabin/conda.bat activate py3.8
-python -m pip install twine
-python -m twine upload dist/*
